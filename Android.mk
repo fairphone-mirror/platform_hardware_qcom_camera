@@ -6,6 +6,9 @@ ifneq ($(TARGET_BOARD_AUTO),true)
         ifneq ($(filter msm8998,$(TARGET_BOARD_PLATFORM)),)
           include $(call all-makefiles-under,$(call my-dir)/msm8998)
         endif
+        ifneq ($(filter msm8974,$(TARGET_BOARD_PLATFORM)),)
+          include $(call all-makefiles-under,$(call my-dir)/msm8974)
+        endif
       endif
     endif
   endif
